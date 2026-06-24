@@ -1,20 +1,6 @@
 import { useRef, useEffect } from 'react'
 import gsap from 'gsap'
 import ParticleCanvas from '../components/ParticleCanvas'
-
-// Animated API flow node — pure CSS/SVG decoration
-function ApiFlowNode({ x, y, label, delay }: { x: string; y: string; label: string; delay: number }) {
-  return (
-    <div
-      className="absolute hidden lg:flex items-center gap-2 font-mono text-[10px] tracking-widest px-3 py-1.5 rounded-full glass-card border border-[#00f5ff]/15 text-[#00f5ff]/50"
-      style={{ left: x, top: y, animationDelay: `${delay}s` }}
-    >
-      <span className="w-1.5 h-1.5 rounded-full bg-[#00f5ff] animate-pulse" style={{ animationDelay: `${delay}s` }} />
-      {label}
-    </div>
-  )
-}
-
 export default function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null)
   const titleRef = useRef<HTMLDivElement>(null)
@@ -231,7 +217,7 @@ export default function HeroSection() {
             >
               View Projects
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </a>
             <a
